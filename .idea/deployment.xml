@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PublishConfigData" serverName="git@github.com:DominikMoore/Circular_Template_List_Lab.git" remoteFilesAllowedToDisappearOnAutoupload="false" />
+  <component name="PublishConfigData" serverName="git@github.com:DominikMoore/Circular_Template_List_Lab.git" uploadOnCheckin="3dc80925-3a49-4fb1-8eed-5fdab07514eb" remoteFilesAllowedToDisappearOnAutoupload="false">
+    <option name="myUploadOnCheckinName" value="git@github.com:DominikMoore/Circular_Template_List_Lab.git" />
+  </component>
 </project>
