@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig authType="PASSWORD" connectionConfig="{&quot;serverAliveInterval&quot;:300}" id="aef89e1f-d4b4-4611-abd0-36f8bfcc83db" port="22" customName="git@github.com:DominikMoore/Circular_Template_List_Lab.git" nameFormat="CUSTOM" useOpenSSHConfig="true">
+        <option name="customName" value="git@github.com:DominikMoore/Circular_Template_List_Lab.git" />
+      </sshConfig>
+    </configs>
+  </component>
+</project>

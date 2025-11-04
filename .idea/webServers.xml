@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="3dc80925-3a49-4fb1-8eed-5fdab07514eb" name="git@github.com:DominikMoore/Circular_Template_List_Lab.git">
+        <fileTransfer accessType="SFTP" port="22" sshConfigId="aef89e1f-d4b4-4611-abd0-36f8bfcc83db" sshConfig="git@github.com:DominikMoore/Circular_Template_List_Lab.git">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
