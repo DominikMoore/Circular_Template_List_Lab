@@ -29,7 +29,7 @@ int getIntInput(const std::string& prompt) {
 
 // === 6. Main Program Loop ===
 int main() {
-    LinkedList myPlaylist;
+    LinkedList<Media*> myPlaylist;
     int choice = 0;
 
     std::cout << "Welcome to the Playlist Manager Starter Program (Polymorphic Edition)!" << std::endl;
@@ -50,7 +50,7 @@ int main() {
 
         if (!(std::cin >> choice)) {
             std::cout << "Invalid input. Exiting." << std::endl;
-            choice = 5;
+            break;
         }
 
         switch (choice) {
